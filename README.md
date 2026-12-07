@@ -1,25 +1,25 @@
-# 🎈 Blank app template
+# Case E EOR Interactive Tool
 
-A simple Streamlit app template for you to modify!
+PNGE5212 – Secondary and Enhanced Oil Recovery.
 
-[![Open in Streamlit](https://static.streamlit.io/badges/streamlit_badge_black_white.svg)](https://blank-app-template.streamlit.app/)
+## How to run
 
-### How to run it on your own machine
+This application is developed using Python and Streamlit.
 
-Prerequisite: install `uv` if you don't already have it.
+The application includes:
 
-```
-$ curl -LsSf https://astral.sh/uv/install.sh | sh
-```
+1. Oil Inventory and Recovery
+2. Mobility and Fractional Flow
+3. Injection Pressure
+4. Capillary Trapping
+5. Sensitivity Analysis
+6. Verification Checks
+7. Learning Record and Engineering Summary
 
-1. Sync the dependencies
+## Deployment
 
-   ```
-   $ uv sync
-   ```
+The application is hosted using Streamlit Community Cloud and connected to GitHub.
 
-2. Run the app
+## Scope
 
-   ```
-   $ uv run streamlit run streamlit_app.py
-   ```
+This is an engineering screening tool, not a full reservoir simulator.
