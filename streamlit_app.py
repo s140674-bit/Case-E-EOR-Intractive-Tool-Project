@@ -237,7 +237,7 @@ tabs = st.tabs([
 
 with tabs[0]:
     st.header("EOR Concept Map and Course Connections")
-    st.write("Select a topic in the map to jump to its explanation. Each topic links its physical meaning, governing equation, variables, assumptions, manual-work location and computational result.")
+    st.write("For further explanation scroll down. Each topic links its physical meaning, governing equation, variables, assumptions, manual-work location and computational result.")
 
     st.markdown("""
     <div class="mindmap">
