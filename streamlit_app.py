@@ -56,6 +56,23 @@ st.markdown("""
 </div>
 """, unsafe_allow_html=True)
 
+# ---------- Student Information ----------
+st.markdown("""
+<div style="
+    background:#F2F6F8;
+    border-left:5px solid #087E8B;
+    padding:12px 20px;
+    border-radius:10px;
+    margin:0 0 22px 0;
+">
+    <b style="color:#12304A;">Student Information</b><br>
+    Student Name: Maya Al Mughairi<br>
+    Student ID: 140674<br>
+    Supervisor: Dr. Alireza Kazemi<br>
+</div>
+
+""", unsafe_allow_html=True)
+
 # ============================================================
 # DECLARED CASE DATA AND INPUTS
 # ============================================================
