@@ -338,8 +338,7 @@ with tabs[0]:
     for title, explanation in refs:
         with st.expander(title):
             st.write(explanation)
-    st.caption("Page references are PDF viewer page numbers. References 3 and 4 were checked against the available course PDFs. References 1 and 2 follow the exact suggested-reading list in the project brief; the separate PDF for reference 2 was not available for independent page verification.")
-
+    
 # ============================================================
 # TAB 2 — OIL INVENTORY
 # ============================================================
