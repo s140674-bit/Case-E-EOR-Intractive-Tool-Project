@@ -570,7 +570,7 @@ with tabs[6]:
     baseline_contacted_initial = VP * ev * SOI
     tests = [
         ["Reference pressure", "0.50 MPa", f"{ref_dp:.3f} MPa", abs(ref_dp-0.50)<1e-9],
-        ["Case E baseline: initial oil in contacted pores (produced + residual)", "45,500 reservoir m³", f"{baseline_contacted_initial:,.0f} reservoir m³", abs(baseline_contacted_initial-45500)<1e-8],
+        ["Case E baseline: initial oil in contacted region", "45,500 reservoir m³", f"{baseline_contacted_initial:,.0f} reservoir m³", abs(baseline_contacted_initial-45500)<1e-8],
         ["Full contact: initial oil in contacted pores", "70,000 reservoir m³", f"{full_contacted_initial:,.0f} reservoir m³", abs(full_contacted_initial-70000)<1e-8],
         ["Full contact: oil displaced from contacted pores", "45,000 reservoir m³", f"{full['produced']:,.0f} reservoir m³", abs(full['produced']-45000)<1e-8],
         ["Full contact: residual oil in contacted pores", "25,000 reservoir m³", f"{full['contacted_residual']:,.0f} reservoir m³", abs(full['contacted_residual']-25000)<1e-8],
